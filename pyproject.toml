@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ms2bicps"
+version = "0.1.0"
+description = "Bidirectional Conditional Peak Scoring for Tandem Mass Spectral Retrieval"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.25",
+    "pandas>=2.2",
+    "pyarrow>=19",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
